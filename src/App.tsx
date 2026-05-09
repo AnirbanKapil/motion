@@ -1,4 +1,5 @@
 import Content from "./components/content"
+import Card from "./components/ui/card"
 
 
 function App() {
