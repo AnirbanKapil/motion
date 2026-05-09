@@ -1,8 +1,15 @@
+import Content from "./components/content"
 
 
 function App() {
   return (
-    <div className='bg-amber-800 text-5xl'>Hello</div>
+    <div className=" bg-neutral-900"   style={{
+        backgroundImage:
+          "radial-gradient(rgba(255,255,255,0.2) 1px, transparent 1px)",
+        backgroundSize: "15px 15px",
+      }}>
+    <Content />
+    </div>
   )
 }
 
